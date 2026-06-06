@@ -1,0 +1,6 @@
+gradio
+huaweicloudsdkcore
+huaweicloudsdkfrs
+pyttsx3
+requests
+Pillow

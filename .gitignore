@@ -1,0 +1,15 @@
+.idea/
+__pycache__/
+*.py[cod]
+
+venv/
+venv_py39_backup/
+.venv/
+
+access_log.json
+employee_db.json
+concurrent.json
+voice_cache/
+
+.env
+*.log
