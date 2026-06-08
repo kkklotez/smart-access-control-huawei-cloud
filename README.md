@@ -105,6 +105,4 @@ python tests/test_security.py
 python tests/test_view_logs.py
 ```
 
-## 说明
 
-这是课程作业项目，重点展示云端人脸识别服务在门禁场景中的集成方式，以及基础安全策略、日志审计和交互界面实现。
